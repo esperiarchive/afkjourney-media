@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "scenes": {
+    "00": {
+      "track": "login"
+    },
+    "mn": {
+      "track": "login"
+    },
+    "ep1_01": {
+      "track": "login_ep1"
+    },
+    "ep1_02": {
+      "track": "login_ep1"
+    },
+    "ep2_01": {
+      "track": "login_ep2_01"
+    },
+    "ep2_02": {
+      "track": "login_ep2_02"
+    },
+    "ep2_03": {
+      "track": "login_ep2_02"
+    },
+    "ep3_01": {
+      "track": "login_ep3_01"
+    },
+    "ep3_02": {
+      "track": "login_ep3_02"
+    },
+    "ep3_03": {
+      "track": "login_ep3_03"
+    },
+    "ep3_04": {
+      "track": "login_ep3_04"
+    },
+    "ep4_01": {
+      "track": "login_ep4_01"
+    },
+    "ep4_02": {
+      "track": "login_ep4_01"
+    },
+    "ep4_03": {
+      "track": "login_ep4_01"
+    },
+    "ep4_05": {
+      "track": "login_ep4_02"
+    },
+    "ep4_06": {
+      "track": "login_ep4_03"
+    },
+    "ep4_07": {
+      "track": "login_ep4_01"
+    },
+    "ep4_04": {
+      "track": "login_ep4_03"
+    },
+    "ep5_01": {
+      "track": "login_ep5_01"
+    },
+    "ep5_02": {
+      "track": "login_ep5_01"
+    },
+    "ep5_03": {
+      "track": "login_ep5_01"
+    },
+    "ep5_04": {
+      "track": "login_ep5_02"
+    },
+    "ep5_05": {
+      "track": "login_ep5_01"
+    },
+    "ep5_06": {
+      "track": "login_ep5_01"
+    },
+    "ep5_07": {
+      "track": "login_ep5_01"
+    },
+    "ep6_01": {
+      "track": "login_ep6_01"
+    },
+    "ep6_02": {
+      "track": "login_ep6_01"
+    },
+    "ep6_03": {
+      "track": "login_ep6_01"
+    },
+    "ep6_04": {
+      "track": "login_ep6_01"
+    },
+    "ep6_05": {
+      "track": "login_ep6_02"
+    },
+    "ep6_06": {
+      "track": "login_ep6_01"
+    },
+    "ep6_07": {
+      "track": "login_ep6_02"
+    },
+    "ep7_01": {
+      "track": "login_ep7_01"
+    },
+    "ep7_02a": {
+      "track": "login_ep7_02"
+    },
+    "ep7_02b": {
+      "track": "login_ep7_02"
+    },
+    "ep7_02c": {
+      "track": "login_ep7_02"
+    },
+    "ep7_03": {
+      "track": "login_ep7_02"
+    },
+    "ep7_04": {
+      "track": "login_ep7_03"
+    },
+    "ep7_05a": {
+      "track": "login_ep7_04"
+    },
+    "ep7_06a": {
+      "track": "login_ep7_04"
+    },
+    "ep7_05b": {
+      "track": "login_ep7_04"
+    },
+    "ep7_06b": {
+      "track": "login_ep7_04"
+    },
+    "ep8_01": {
+      "track": "login_ep8_01"
+    },
+    "ep8_02": {
+      "track": "login_ep8_02"
+    },
+    "ep8_03": {
+      "track": "login_ep8_03-en",
+      "languages": {
+        "cn": "login_ep8_03-cn"
+      }
+    },
+    "ep8_04a": {
+      "track": "login_ep8_03-en",
+      "languages": {
+        "cn": "login_ep8_03-cn"
+      }
+    },
+    "ep8_04b": {
+      "track": "login_ep8_03-en",
+      "languages": {
+        "cn": "login_ep8_03-cn"
+      }
+    },
+    "ep8_04c": {
+      "track": "login_ep8_03-en",
+      "languages": {
+        "cn": "login_ep8_03-cn"
+      }
+    },
+    "ep8_04d": {
+      "track": "login_ep8_03-en",
+      "languages": {
+        "cn": "login_ep8_03-cn"
+      }
+    },
+    "ep8_04e": {
+      "track": "login_ep8_03-en",
+      "languages": {
+        "cn": "login_ep8_03-cn"
+      }
+    }
+  },
+  "tracks": {
+    "login_ep8_03-cn": {
+      "url": "music/login_ep8_03-cn.webm",
+      "bytes": 4222427,
+      "sha256": "e6425d3e27dd105d58c56da5ca1640eb52175f3f67226646c32f1dcdfa1ef7fd",
+      "duration": 257.216,
+      "loopStart": 2.173000000000002,
+      "loopEnd": 255.84533333333334
+    },
+    "login_ep8_03-en": {
+      "url": "music/login_ep8_03-en.webm",
+      "bytes": 4217325,
+      "sha256": "d7197722c52c5a9b2797f1f76fae554c06be1e5ce895dbb0f7a76912fb6b5cd2",
+      "duration": 256.1066666666667,
+      "loopStart": 2.176666666666648,
+      "loopEnd": 254.736
+    },
+    "login": {
+      "url": "music/login.webm",
+      "bytes": 3501189,
+      "sha256": "d7640498071a250c0cd2473fa660d545ee0202b2250f88242383d65e1fd6c717",
+      "duration": 209.25866666666667,
+      "loopStart": 2.172458333333333,
+      "loopEnd": 207.888
+    },
+    "login_ep3_01": {
+      "url": "music/login_ep3_01.webm",
+      "bytes": 1047080,
+      "sha256": "b5d1bf0a418f17fa8e72819e70707f249137fc21ffed93b5baa2a62ebf78d764",
+      "duration": 61.67466666666667,
+      "loopStart": 7.782666666666667,
+      "loopEnd": 60.282666666666664
+    },
+    "login_ep3_02": {
+      "url": "music/login_ep3_02.webm",
+      "bytes": 1194078,
+      "sha256": "809aaa0cc7100537e6336fa0ee912196d5b3b3e01a5a2cf1ce33f9f284efa2a4",
+      "duration": 63.36,
+      "loopStart": 11.689333333333334,
+      "loopEnd": 61.989333333333335
+    },
+    "login_ep3_03": {
+      "url": "music/login_ep3_03.webm",
+      "bytes": 861080,
+      "sha256": "d68d7ce414e20f53a06f5d19cf2cd7aaaec43fdf5a1a7f5a7891001d34102aaf",
+      "duration": 54.29333333333334,
+      "loopStart": 9.171208333333333,
+      "loopEnd": 52.922666666666665
+    },
+    "login_ep3_04": {
+      "url": "music/login_ep3_04.webm",
+      "bytes": 1025636,
+      "sha256": "6defa30efaef1864ae58331fdd01d343d090ba52587dfe783435301afd9bb40c",
+      "duration": 61.333333333333336,
+      "loopStart": 11.189125,
+      "loopEnd": 59.962666666666664
+    },
+    "login_ep4_01": {
+      "url": "music/login_ep4_01.webm",
+      "bytes": 970045,
+      "sha256": "96d8fe42c8b0cfc213482ba1f4e10baf6cda89ccce720f4b969e5d219bb1fa8a",
+      "duration": 55.936,
+      "loopStart": 3.5653333333333332,
+      "loopEnd": 54.565333333333335
+    },
+    "login_ep4_02": {
+      "url": "music/login_ep4_02.webm",
+      "bytes": 898248,
+      "sha256": "c4c847f6e227a5b9fd67d05f7033ddfe9236c688413dca0e4786f443d43a9380",
+      "duration": 58.218666666666664,
+      "loopStart": 4.5899375,
+      "loopEnd": 56.848
+    },
+    "login_ep4_03": {
+      "url": "music/login_ep4_03.webm",
+      "bytes": 676337,
+      "sha256": "1ceaa5e166f484d709a35ff7a40d3cae1838b951d51df27fea7232cbe3eb6ff1",
+      "duration": 43.264,
+      "loopStart": 3.10725,
+      "loopEnd": 41.89333333333333
+    },
+    "login_ep5_01": {
+      "url": "music/login_ep5_01.webm",
+      "bytes": 1849104,
+      "sha256": "8b048cbc835dfe3138fa0915ee39a8e86a3cef008c67fab8d645005516b27fa3",
+      "duration": 108.90666666666667,
+      "loopStart": 6.1896666666666675,
+      "loopEnd": 107.536
+    },
+    "login_ep5_02": {
+      "url": "music/login_ep5_02.webm",
+      "bytes": 1012748,
+      "sha256": "2d8fec9d79cb7b6f60c492a95eb949113d5de4dac7069f117296f0f0e991bb4b",
+      "duration": 64.93866666666666,
+      "loopStart": 4.482333333333337,
+      "loopEnd": 63.54666666666667
+    },
+    "login_ep6_01": {
+      "url": "music/login_ep6_01.webm",
+      "bytes": 1412214,
+      "sha256": "18604845b1a96f5c24bc6b704e4efc03456ee04ef5b13d588a7285066d14a936",
+      "duration": 85.78133333333334,
+      "loopStart": 4.00233333333334,
+      "loopEnd": 84.41066666666667
+    },
+    "login_ep6_02": {
+      "url": "music/login_ep6_02.webm",
+      "bytes": 1568626,
+      "sha256": "8f75e6ea945fa7c96f6ddc4fc4fb98fdea742bedd3e66181193275a68cb008fd",
+      "duration": 98.112,
+      "loopStart": 4.000666666666675,
+      "loopEnd": 96.72
+    },
+    "login_ep7_01": {
+      "url": "music/login_ep7_01.webm",
+      "bytes": 2326128,
+      "sha256": "f5f606b4fe6b0a21998b7b68022fdf1cc095c09935b07fca3f8a71c9095cd791",
+      "duration": 140.75733333333332,
+      "loopStart": 4.012333333333316,
+      "loopEnd": 139.38666666666666
+    },
+    "login_ep7_02": {
+      "url": "music/login_ep7_02.webm",
+      "bytes": 1508607,
+      "sha256": "94814af4792467389c1d8c571afca3016c4efcb8cc3904fb9027ac072ea70a84",
+      "duration": 97.55733333333333,
+      "loopStart": 3.9991041666666667,
+      "loopEnd": 96.18666666666667
+    },
+    "login_ep7_03": {
+      "url": "music/login_ep7_03.webm",
+      "bytes": 1493084,
+      "sha256": "b3f6e0651e438eaf5515b58a130e8625937bf065606e7faa3dacc031a92017c6",
+      "duration": 95.552,
+      "loopStart": 3.3499375,
+      "loopEnd": 94.18133333333333
+    },
+    "login_ep7_04": {
+      "url": "music/login_ep7_04.webm",
+      "bytes": 2867908,
+      "sha256": "451abdb540dbca032a04e874e0b9fe46288f9e63148c76150ca605140dd87e94",
+      "duration": 172.416,
+      "loopStart": 4.0049999999999955,
+      "loopEnd": 171.04533333333333
+    },
+    "login_ep8_01": {
+      "url": "music/login_ep8_01.webm",
+      "bytes": 1344317,
+      "sha256": "089064d81e910f40d1f1b302137f0ba0de5a68dea3e84fa8db538d1fe7a81711",
+      "duration": 77.99466666666666,
+      "loopStart": 2.1896666666666675,
+      "loopEnd": 76.624
+    },
+    "login_ep8_02": {
+      "url": "music/login_ep8_02.webm",
+      "bytes": 1101625,
+      "sha256": "52fa460e313e32071f85924dabacda509bf0e7ae6af29382a79957259dfccd26",
+      "duration": 66.92266666666667,
+      "loopStart": 3.3751875,
+      "loopEnd": 65.552
+    },
+    "login_ep1": {
+      "url": "music/login_ep1.webm",
+      "bytes": 2066324,
+      "sha256": "89889f30d71f28c1325add50cfcb4700a7cb4f248dc74c6fb3f5313d3ba7aee3",
+      "duration": 116.224,
+      "loopStart": 2.18175,
+      "loopEnd": 114.85333333333334
+    },
+    "login_ep2_01": {
+      "url": "music/login_ep2_01.webm",
+      "bytes": 1830137,
+      "sha256": "f982b40dda595e5e125b4aff12629710e1b536f9749a642dbc6e0c5385991f9c",
+      "duration": 113.13066666666667,
+      "loopStart": 2.710333333333324,
+      "loopEnd": 111.73866666666666
+    },
+    "login_ep2_02": {
+      "url": "music/login_ep2_02.webm",
+      "bytes": 787209,
+      "sha256": "8147d5deed07144d13c81160c7be27d29c18bc5704b33174d55566755469333f",
+      "duration": 48.128,
+      "loopStart": 9.965729166666666,
+      "loopEnd": 46.757333333333335
+    }
+  }
+}
